@@ -3,7 +3,10 @@
 Note: This project is just a basic intro for begineers who are just starting out into deep learning just like me. I'm not an expert or anything and my code and explanations may or may not be true 100% of the time. With that said, lets get started shall we.
 
 # Contents
-## 1.  Difference between Image Classification, Object Detection and Image Segmentation
+
+1.  Difference between Image Classification, Object Detection and Image Segmentation 
+
+## Difference between Image Classification, Object Detection and Image Segmentation
   * Image Classification
 
 In simple words, image classification is a technique that is used to classify or predict the class of a specific object in an image. The main goal of this technique is to accurately identify the features in an image. Convolutional Neural Networks (CNNs) is the most popular neural network model that is used for image classification problem.
